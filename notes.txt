@@ -1,0 +1,15 @@
+we are building a nexus ai resolve that solve the customer query and for each 
+query we have a specific agent/tool like for in mannual ecommerce query resolve
+for solve specific quey we have specific person/expert of that particular domain
+so like that in our projects have mutli agents that resolve the specific query like query realated to order status resolve by order_manager agent
+refund realated query resolve by refund_manager agent and query related to replacement damage product, are solve by specific agent 
+and for each query are goal is to give factual and correct answer with fact and evidence 
+
+for start implementing this wonder ful project first we create enviremonet -
+so for that first create env->conda create -n project python=3.12 -y
+this means we create a virtual env that name is project
+
+then activate that env using that command -> conda activate project
+after creating and activate that virtual env we create a list of requirement with their specific version so if we dont use specific version of libraries
+and after some days or if versionn is updated so our project may occurs several dependency errors
+pip install -r requirement 
